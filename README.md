@@ -75,3 +75,4 @@ No. Projects saved in 2026.2 use the updated project format and will not open in
 Vmix Se is an independent Windows application and is not affiliated with, endorsed by, or sponsored by StudioCoast Pty Ltd. vMix is a trademark of its respective owner. Product names and screen references are used for identification only.
 
 <!-- m:f1a4373d10 -->
+
